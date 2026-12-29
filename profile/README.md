@@ -1,4 +1,4 @@
-# Math needs more primitives.
+<a href="https://antimath.github.io"><img src="assets/banner.jpg" width="100%" alt="Math needs more primitives. AntiMath. Accelerating algorithmic advancement."></a>
 
 AntiMath wants to make algorithms exponentially faster, by making the discovery of new algorithms exponentially faster.
 
